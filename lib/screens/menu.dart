@@ -24,7 +24,6 @@ class MyHomePage extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         // Judul aplikasi "Football News" dengan teks putih dan tebal.
-        
         title: const Text(
           'Football News',
           style: TextStyle(

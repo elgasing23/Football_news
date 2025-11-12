@@ -2,9 +2,9 @@ import 'package:flutter/material.dart';
 
 // Asumsikan berkas ini ada di direktori yang sesuai (contoh: di luar folder widgets)
 // Sesuaikan path import berikut jika struktur folder Anda berbeda
-import 'package:flutter/material.dart';
 import 'package:football_news/screens/menu.dart';
 import 'package:football_news/screens/newslist_form.dart';
+import 'package:football_news/screens/news_entry_list.dart';
 
 
 class LeftDrawer extends StatelessWidget {
@@ -70,6 +70,18 @@ class LeftDrawer extends StatelessWidget {
               );
             },
           ),
+
+          ListTile(
+            leading: const Icon(Icons.add_reaction_rounded),
+            title: const Text('News List'),
+            onTap: () {
+                // Route to news list page
+                Navigator.push(
+                    context,
+                    MaterialPageRoute(builder: (context) => const NewsEntryListPage()),
+                );
+            },
+        ),
         ],
       ),
     );
